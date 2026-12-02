@@ -130,6 +130,6 @@ Tecnologias presentes em meus projetos, atividades práticas e estudos, com as q
 
 <h2>📊 &nbsp;Minhas estatísticas no GitHub</h2>
 
-![Erikson Amaral's GitHub Stats](https://github-readme-stats.vercel.app/api?username=eriksonnevesamaral&show_icons=true&theme=dracula)
+![Erikson Amaral's GitHub Stats](https://github-readme-stats.vercel.app/api?username=KsoAmaral&show_icons=true&theme=dracula)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eriksonnevesamaral&layout=compact&theme=dracula)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KsoAmaral&layout=compact&theme=dracula)
